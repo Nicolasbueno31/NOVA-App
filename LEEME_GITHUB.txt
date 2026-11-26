@@ -1,0 +1,13 @@
+NOVA SCAO v3.1 - Repositorio GitHub Pages
+
+Icono conservado: fondo rojo, casco blanco, texto NOVA SCAO.
+
+1. Descomprimir este ZIP.
+2. Subir los archivos de la raiz al repositorio GitHub Pages, sustituyendo los existentes.
+3. Confirmar que index.html, manifest.webmanifest, sw.js, icon-192.png e icon-512.png estan juntos en la raiz.
+4. En Android: abrir la URL publicada con Chrome y usar Instalar aplicacion.
+5. La PWA depende de SQL Supabase y workflow n8n v3.1 configurados y validados; no habilitar automatizaciones sin prueba.
+
+Actualización: autorización obligatoria de horas extras. En el capítulo 3 debe ingresarse el nombre de quien autoriza para avanzar si hay horas extras. El dato se guarda en el JSON de la jornada enviado a Supabase.
+
+Actualizacion: boton Eliminar jornada disponible solo para administradores (verificacion RPC scao_es_admin), doble confirmacion, borrado RPC scao_eliminar_jornada, verificacion de desaparicion y sincronizacion del historial. El Excel se actualiza en ejecucion exitosa del n8n configurado.
